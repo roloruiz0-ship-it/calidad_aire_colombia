@@ -20,7 +20,8 @@ El propósito de este estudio es identificar brechas territoriales en la calidad
 
 ## 📸 Captura de Pantalla del Dashboard
 
-![Vista principal del Dashboard de Calidad del Aire en Colombia](capturas/Dashboard.png)
+<img width="1352" height="635" alt="Dashboard" src="https://github.com/user-attachments/assets/cc76df5a-3090-43fd-b95e-0620a0e91a4c" />
+
 
 ---
 
