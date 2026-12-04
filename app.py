@@ -474,6 +474,15 @@ with tab_narrativa:
             f"- El promedio general para las variables seleccionadas es de **{df_filtrado['Promedio'].mean():.2f} µg/m³**."
         )
 
+st.info(
+    "**📊 Concentración de los incumplimientos:** Existe una relación muy estrecha entre "
+    "la cantidad de días que se rebasa la norma y el volumen total de excedencias registradas. "
+    "En términos de gestión, esto indica que los lugares o periodos con mayor número de días "
+    "afectados no presentan incumplimientos aislados o marginales, sino una alta acumulación "
+    "de eventos fuera de norma, lo que permite usar cualquiera de los dos indicadores como "
+    "señal confiable para priorizar zonas de control."
+)
+
     st.markdown("""
     #### 3. ¿Qué significa y qué se recomienda?
     - **Priorización territorial:** Concentrar las estrategias de control de emisiones (transporte, industria y quemas) en los territorios que superan los umbrales de la Resolución 2254 de 2017.
